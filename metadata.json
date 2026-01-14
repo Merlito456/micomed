@@ -1,0 +1,8 @@
+{
+  "name": "MICO MED TRADING CORPORATION",
+  "description": "A premium corporate website for MICO MED TRADING CORPORATION, a leading provider of medical equipment and healthcare solutions, featuring an AI-powered product consultant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
